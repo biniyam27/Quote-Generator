@@ -13,7 +13,7 @@ useEffect(()=>{
 
   return (
   <div className='quote'>
-    <h1>Motivational Quote</h1>
+    <h1>Bina Live Quote</h1>
     <div className="container">
      <div className="data">
     <h4>"{data.quote}"</h4>
